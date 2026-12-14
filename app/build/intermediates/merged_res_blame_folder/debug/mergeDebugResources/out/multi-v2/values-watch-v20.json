@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.inari.sms.app-mergeDebugResources-41:/values-watch-v20/values-watch-v20.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\sycom\\Desktop\\Alcorlink_Android_SmartCardApp_V1.5.7.00\\SmartCardApp\\gradle\\caches\\9.3.0\\transforms\\3191ae9a59ac71533b16df96cc90fcbd\\workspace\\transformed\\appcompat-1.6.1\\res\\values-watch-v20\\values-watch-v20.xml",
+                    "from": {
+                        "startLines": "2,5,8",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,214,385",
+                        "endLines": "4,7,10",
+                        "endColumns": "12,12,12",
+                        "endOffsets": "209,380,553"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,252 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.inari.sms"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature
+11-->D:\inari sms\app\src\main\AndroidManifest.xml:5:5-7:36
+12        android:name="android.hardware.telephony"
+12-->D:\inari sms\app\src\main\AndroidManifest.xml:6:9-50
+13        android:required="false" />
+13-->D:\inari sms\app\src\main\AndroidManifest.xml:7:9-33
+14    <uses-feature
+14-->D:\inari sms\app\src\main\AndroidManifest.xml:5:5-7:36
+15        android:name="android.hardware.telephony"
+15-->D:\inari sms\app\src\main\AndroidManifest.xml:6:9-50
+16        android:required="false" />
+16-->D:\inari sms\app\src\main\AndroidManifest.xml:7:9-33
+17
+18    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+18-->D:\inari sms\app\src\main\AndroidManifest.xml:12:5-70
+18-->D:\inari sms\app\src\main\AndroidManifest.xml:12:22-67
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->D:\inari sms\app\src\main\AndroidManifest.xml:13:5-67
+19-->D:\inari sms\app\src\main\AndroidManifest.xml:13:22-64
+20    <uses-permission android:name="android.permission.SEND_SMS" />
+20-->D:\inari sms\app\src\main\AndroidManifest.xml:14:5-67
+20-->D:\inari sms\app\src\main\AndroidManifest.xml:14:22-64
+21    <uses-permission android:name="android.permission.READ_CONTACTS" />
+21-->D:\inari sms\app\src\main\AndroidManifest.xml:15:5-72
+21-->D:\inari sms\app\src\main\AndroidManifest.xml:15:22-69
+22    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+22-->D:\inari sms\app\src\main\AndroidManifest.xml:16:5-79
+22-->D:\inari sms\app\src\main\AndroidManifest.xml:16:22-76
+23    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+23-->D:\inari sms\app\src\main\AndroidManifest.xml:17:5-85
+23-->D:\inari sms\app\src\main\AndroidManifest.xml:17:22-82
+24    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+24-->D:\inari sms\app\src\main\AndroidManifest.xml:18:5-77
+24-->D:\inari sms\app\src\main\AndroidManifest.xml:18:22-74
+25    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+25-->D:\inari sms\app\src\main\AndroidManifest.xml:19:5-77
+25-->D:\inari sms\app\src\main\AndroidManifest.xml:19:22-74
+26    <uses-permission android:name="android.permission.BLUETOOTH" />
+26-->D:\inari sms\app\src\main\AndroidManifest.xml:20:5-68
+26-->D:\inari sms\app\src\main\AndroidManifest.xml:20:22-65
+27    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+27-->D:\inari sms\app\src\main\AndroidManifest.xml:21:5-76
+27-->D:\inari sms\app\src\main\AndroidManifest.xml:21:22-73
+28
+29    <permission
+29-->[androidx.core:core:1.12.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\97d60952df854271240376c6662c8df7\workspace\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+30        android:name="com.inari.sms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+30-->[androidx.core:core:1.12.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\97d60952df854271240376c6662c8df7\workspace\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+31        android:protectionLevel="signature" />
+31-->[androidx.core:core:1.12.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\97d60952df854271240376c6662c8df7\workspace\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+32
+33    <uses-permission android:name="com.inari.sms.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+33-->[androidx.core:core:1.12.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\97d60952df854271240376c6662c8df7\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+33-->[androidx.core:core:1.12.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\97d60952df854271240376c6662c8df7\workspace\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+34
+35    <application
+35-->D:\inari sms\app\src\main\AndroidManifest.xml:23:5-65:19
+36        android:name="com.inari.sms.SmsAutoResponderApp"
+36-->D:\inari sms\app\src\main\AndroidManifest.xml:24:9-44
+37        android:allowBackup="true"
+37-->D:\inari sms\app\src\main\AndroidManifest.xml:25:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.12.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\97d60952df854271240376c6662c8df7\workspace\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+39        android:debuggable="true"
+40        android:extractNativeLibs="false"
+41        android:icon="@mipmap/ic_launcher"
+41-->D:\inari sms\app\src\main\AndroidManifest.xml:27:9-43
+42        android:label="Inari SMS"
+42-->D:\inari sms\app\src\main\AndroidManifest.xml:26:9-34
+43        android:roundIcon="@mipmap/ic_launcher_round"
+43-->D:\inari sms\app\src\main\AndroidManifest.xml:28:9-54
+44        android:theme="@style/Theme.InariSMS" >
+44-->D:\inari sms\app\src\main\AndroidManifest.xml:29:9-46
+45        <activity
+45-->D:\inari sms\app\src\main\AndroidManifest.xml:31:9-37:20
+46            android:name="com.inari.sms.ui.settings.SettingsActivity"
+46-->D:\inari sms\app\src\main\AndroidManifest.xml:31:19-63
+47            android:exported="true" >
+47-->D:\inari sms\app\src\main\AndroidManifest.xml:32:13-36
+48            <intent-filter>
+48-->D:\inari sms\app\src\main\AndroidManifest.xml:33:13-36:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->D:\inari sms\app\src\main\AndroidManifest.xml:34:17-69
+49-->D:\inari sms\app\src\main\AndroidManifest.xml:34:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->D:\inari sms\app\src\main\AndroidManifest.xml:35:17-77
+51-->D:\inari sms\app\src\main\AndroidManifest.xml:35:27-74
+52            </intent-filter>
+53        </activity>
+54
+55        <receiver
+55-->D:\inari sms\app\src\main\AndroidManifest.xml:39:9-44:20
+56            android:name="com.inari.sms.core.receiver.SmsReceiver"
+56-->D:\inari sms\app\src\main\AndroidManifest.xml:39:19-60
+57            android:exported="true" >
+57-->D:\inari sms\app\src\main\AndroidManifest.xml:40:13-36
+58            <intent-filter android:priority="999" >
+58-->D:\inari sms\app\src\main\AndroidManifest.xml:41:13-43:29
+58-->D:\inari sms\app\src\main\AndroidManifest.xml:41:28-50
+59                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+59-->D:\inari sms\app\src\main\AndroidManifest.xml:42:17-82
+59-->D:\inari sms\app\src\main\AndroidManifest.xml:42:25-79
+60            </intent-filter>
+61        </receiver>
+62
+63        <service
+63-->D:\inari sms\app\src\main\AndroidManifest.xml:46:9-47:40
+64            android:name="com.inari.sms.core.service.ReplyOrchestratorService"
+64-->D:\inari sms\app\src\main\AndroidManifest.xml:46:18-71
+65            android:exported="false" />
+65-->D:\inari sms\app\src\main\AndroidManifest.xml:47:13-37
+66
+67        <receiver
+67-->D:\inari sms\app\src\main\AndroidManifest.xml:49:9-56:20
+68            android:name="com.inari.sms.detection.DrivingStateReceiver"
+68-->D:\inari sms\app\src\main\AndroidManifest.xml:49:19-65
+69            android:exported="true" >
+69-->D:\inari sms\app\src\main\AndroidManifest.xml:50:13-36
+70            <intent-filter>
+70-->D:\inari sms\app\src\main\AndroidManifest.xml:51:13-55:29
+71                <action android:name="android.intent.action.DOCK_EVENT" />
+71-->D:\inari sms\app\src\main\AndroidManifest.xml:52:17-75
+71-->D:\inari sms\app\src\main\AndroidManifest.xml:52:25-72
+72                <action android:name="android.bluetooth.device.action.ACL_CONNECTED" />
+72-->D:\inari sms\app\src\main\AndroidManifest.xml:53:17-88
+72-->D:\inari sms\app\src\main\AndroidManifest.xml:53:25-85
+73                <action android:name="android.bluetooth.device.action.ACL_DISCONNECTED" />
+73-->D:\inari sms\app\src\main\AndroidManifest.xml:54:17-91
+73-->D:\inari sms\app\src\main\AndroidManifest.xml:54:25-88
+74            </intent-filter>
+75        </receiver>
+76        <receiver
+76-->D:\inari sms\app\src\main\AndroidManifest.xml:58:9-64:20
+77            android:name="com.inari.sms.detection.DrivingPromptReceiver"
+77-->D:\inari sms\app\src\main\AndroidManifest.xml:58:19-66
+78            android:exported="false" >
+78-->D:\inari sms\app\src\main\AndroidManifest.xml:59:13-37
+79            <intent-filter>
+79-->D:\inari sms\app\src\main\AndroidManifest.xml:60:13-63:29
+80                <action android:name="com.inari.sms.ACTION_SET_DRIVER" />
+80-->D:\inari sms\app\src\main\AndroidManifest.xml:61:17-74
+80-->D:\inari sms\app\src\main\AndroidManifest.xml:61:25-71
+81                <action android:name="com.inari.sms.ACTION_SET_PASSENGER" />
+81-->D:\inari sms\app\src\main\AndroidManifest.xml:62:17-77
+81-->D:\inari sms\app\src\main\AndroidManifest.xml:62:25-74
+82            </intent-filter>
+83        </receiver>
+84
+85        <activity
+85-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\68ae64f8c00402cdbe102662ad4aa170\workspace\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:9-22:45
+86            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+86-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\68ae64f8c00402cdbe102662ad4aa170\workspace\transformed\play-services-base-18.1.0\AndroidManifest.xml:20:19-85
+87            android:exported="false"
+87-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\68ae64f8c00402cdbe102662ad4aa170\workspace\transformed\play-services-base-18.1.0\AndroidManifest.xml:22:19-43
+88            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+88-->[com.google.android.gms:play-services-base:18.1.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\68ae64f8c00402cdbe102662ad4aa170\workspace\transformed\play-services-base-18.1.0\AndroidManifest.xml:21:19-78
+89
+90        <meta-data
+90-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\03f95a1d886a4bc6e9c6e1fb695be2ca\workspace\transformed\play-services-basement-18.1.0\AndroidManifest.xml:21:9-23:69
+91            android:name="com.google.android.gms.version"
+91-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\03f95a1d886a4bc6e9c6e1fb695be2ca\workspace\transformed\play-services-basement-18.1.0\AndroidManifest.xml:22:13-58
+92            android:value="@integer/google_play_services_version" />
+92-->[com.google.android.gms:play-services-basement:18.1.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\03f95a1d886a4bc6e9c6e1fb695be2ca\workspace\transformed\play-services-basement-18.1.0\AndroidManifest.xml:23:13-66
+93
+94        <provider
+94-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\201475e39c33843d5c7a42ecb5212572\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+95            android:name="androidx.startup.InitializationProvider"
+95-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\201475e39c33843d5c7a42ecb5212572\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+96            android:authorities="com.inari.sms.androidx-startup"
+96-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\201475e39c33843d5c7a42ecb5212572\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+97            android:exported="false" >
+97-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\201475e39c33843d5c7a42ecb5212572\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+98            <meta-data
+98-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\201475e39c33843d5c7a42ecb5212572\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+99-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\201475e39c33843d5c7a42ecb5212572\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+100                android:value="androidx.startup" />
+100-->[androidx.emoji2:emoji2:1.2.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\201475e39c33843d5c7a42ecb5212572\workspace\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+101            <meta-data
+101-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sycom\.gradle\caches\9.3.0\transforms\0f98188adf6c1d8b1f66fad6fef0c316\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+102                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+102-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sycom\.gradle\caches\9.3.0\transforms\0f98188adf6c1d8b1f66fad6fef0c316\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+103                android:value="androidx.startup" />
+103-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\sycom\.gradle\caches\9.3.0\transforms\0f98188adf6c1d8b1f66fad6fef0c316\workspace\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+104            <meta-data
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+105                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+106                android:value="androidx.startup" />
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+107        </provider>
+108
+109        <service
+109-->[androidx.room:room-runtime:2.6.1] C:\Users\sycom\.gradle\caches\9.3.0\transforms\2e1906b0ccb5d82904dfda6eefb9c064\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+110            android:name="androidx.room.MultiInstanceInvalidationService"
+110-->[androidx.room:room-runtime:2.6.1] C:\Users\sycom\.gradle\caches\9.3.0\transforms\2e1906b0ccb5d82904dfda6eefb9c064\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+111            android:directBootAware="true"
+111-->[androidx.room:room-runtime:2.6.1] C:\Users\sycom\.gradle\caches\9.3.0\transforms\2e1906b0ccb5d82904dfda6eefb9c064\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+112            android:exported="false" />
+112-->[androidx.room:room-runtime:2.6.1] C:\Users\sycom\.gradle\caches\9.3.0\transforms\2e1906b0ccb5d82904dfda6eefb9c064\workspace\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+113
+114        <receiver
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+115            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+116            android:directBootAware="false"
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+117            android:enabled="true"
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+118            android:exported="true"
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+119            android:permission="android.permission.DUMP" >
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+121                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+122            </intent-filter>
+123            <intent-filter>
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+124                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+125            </intent-filter>
+126            <intent-filter>
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+127                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+128            </intent-filter>
+129            <intent-filter>
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+130                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\sycom\.gradle\caches\9.3.0\transforms\bd813b23811cbb9d99259fabe159f0f6\workspace\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+131            </intent-filter>
+132        </receiver>
+133    </application>
+134
+135</manifest>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.inari.sms.ai.AiClientTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-14T04:44:53.823Z" hostname="TINY" time="0.115">
+  <properties/>
+  <testcase name="fetchModelsUsesDirectModelsUrl" classname="com.inari.sms.ai.AiClientTest" time="0.096"/>
+  <testcase name="fetchModelsReportsSuccessfulButUnrecognizedResponse" classname="com.inari.sms.ai.AiClientTest" time="0.002"/>
+  <testcase name="fetchModelsUsesBaseUrlWithoutDuplicatingVersionSegment" classname="com.inari.sms.ai.AiClientTest" time="0.003"/>
+  <testcase name="fetchModelsUsesDirectModelsUrlAndSupportsOllamaResponse" classname="com.inari.sms.ai.AiClientTest" time="0.001"/>
+  <testcase name="fetchModelsMapsChatCompletionUrlAndSendsAuthorization" classname="com.inari.sms.ai.AiClientTest" time="0.002"/>
+  <testcase name="fetchModelsFallsBackToTopLevelArrayResponse" classname="com.inari.sms.ai.AiClientTest" time="0.003"/>
+  <testcase name="fetchModelsReportsAuthenticationErrorsWithoutExposingKey" classname="com.inari.sms.ai.AiClientTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

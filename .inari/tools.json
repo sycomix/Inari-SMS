@@ -1,0 +1,783 @@
+{
+  "version": 1,
+  "tools": [
+    {
+      "id": "fs-read-file",
+      "name": "Read File",
+      "description": "Read the contents of a file",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "File path to read"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "category": "filesystem",
+      "tags": [
+        "file",
+        "read",
+        "filesystem"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "fs-write-file",
+      "name": "Write File",
+      "description": "Write content to a file",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "File path to write"
+          },
+          "content": {
+            "type": "string",
+            "description": "Content to write"
+          }
+        },
+        "required": [
+          "path",
+          "content"
+        ]
+      },
+      "category": "filesystem",
+      "tags": [
+        "file",
+        "write",
+        "filesystem"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "fs-list-directory",
+      "name": "List Directory",
+      "description": "List contents of a directory",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "path": {
+            "type": "string",
+            "description": "Directory path"
+          }
+        },
+        "required": [
+          "path"
+        ]
+      },
+      "category": "filesystem",
+      "tags": [
+        "file",
+        "list",
+        "directory"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "git-status",
+      "name": "Git Status",
+      "description": "Get git repository status",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "repoPath": {
+            "type": "string",
+            "description": "Path to git repository"
+          }
+        },
+        "required": [
+          "repoPath"
+        ]
+      },
+      "category": "git",
+      "tags": [
+        "git",
+        "status",
+        "repository"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "git-diff",
+      "name": "Git Diff",
+      "description": "Get git diff for changes",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "repoPath": {
+            "type": "string",
+            "description": "Path to git repository"
+          },
+          "file": {
+            "type": "string",
+            "description": "Specific file to diff"
+          }
+        }
+      },
+      "category": "git",
+      "tags": [
+        "git",
+        "diff",
+        "changes"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "git-log",
+      "name": "Git Log",
+      "description": "Get git commit log",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "repoPath": {
+            "type": "string",
+            "description": "Path to git repository"
+          },
+          "maxCount": {
+            "type": "number",
+            "description": "Maximum number of commits to show"
+          }
+        }
+      },
+      "category": "git",
+      "tags": [
+        "git",
+        "log",
+        "commits"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "terminal-exec",
+      "name": "Execute Command",
+      "description": "Execute a command in the terminal. Returns stdout, stderr, and exitCode regardless of exit status. A nonzero exit code is a valid result containing the compiler/build output.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "command": {
+            "type": "string",
+            "description": "Command to execute"
+          },
+          "cwd": {
+            "type": "string",
+            "description": "Working directory (defaults to workspace root)"
+          },
+          "timeoutMs": {
+            "type": "number",
+            "description": "Kill the command after this many milliseconds and return the output captured so far (default 120000)"
+          }
+        },
+        "required": [
+          "command"
+        ]
+      },
+      "category": "terminal",
+      "tags": [
+        "terminal",
+        "command",
+        "exec"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "terminal-exec-file",
+      "name": "Execute File",
+      "description": "Execute a file in the terminal",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "filePath": {
+            "type": "string",
+            "description": "Path to file to execute"
+          },
+          "args": {
+            "type": "array",
+            "description": "Arguments to pass"
+          }
+        },
+        "required": [
+          "filePath"
+        ]
+      },
+      "category": "terminal",
+      "tags": [
+        "terminal",
+        "file",
+        "execute"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "net-fetch",
+      "name": "HTTP Fetch",
+      "description": "Make an HTTP fetch request",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "URL to fetch"
+          },
+          "method": {
+            "type": "string",
+            "description": "HTTP method",
+            "enum": [
+              "GET",
+              "POST",
+              "PUT",
+              "DELETE"
+            ]
+          },
+          "headers": {
+            "type": "object",
+            "description": "Request headers"
+          },
+          "body": {
+            "type": "string",
+            "description": "Request body"
+          }
+        },
+        "required": [
+          "url"
+        ]
+      },
+      "category": "network",
+      "tags": [
+        "network",
+        "http",
+        "fetch"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "net-post",
+      "name": "HTTP POST",
+      "description": "Send an HTTP POST request",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "description": "URL to post to"
+          },
+          "body": {
+            "type": "object",
+            "description": "Request body"
+          },
+          "headers": {
+            "type": "object",
+            "description": "Request headers"
+          }
+        },
+        "required": [
+          "url",
+          "body"
+        ]
+      },
+      "category": "network",
+      "tags": [
+        "network",
+        "http",
+        "post"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "sys-info",
+      "name": "System Information",
+      "description": "Get system information",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "category": "system",
+      "tags": [
+        "system",
+        "info",
+        "environment"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "sys-env",
+      "name": "Environment Variables (Read)",
+      "description": "Get environment variable value",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Variable name to read"
+          }
+        }
+      },
+      "category": "system",
+      "tags": [
+        "system",
+        "env",
+        "variables",
+        "read"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "sys-env-set",
+      "name": "Environment Variables (Set)",
+      "description": "Set environment variable",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Variable name to set"
+          },
+          "value": {
+            "type": "string",
+            "description": "Variable value"
+          }
+        }
+      },
+      "category": "system",
+      "tags": [
+        "system",
+        "env",
+        "variables",
+        "write"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "task-add",
+      "name": "Add Task",
+      "description": "Add an item to the shared task list so the plan is visible in the chat.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "description": "Short task description"
+          }
+        },
+        "required": [
+          "title"
+        ]
+      },
+      "category": "tasks",
+      "tags": [
+        "tasks",
+        "planning"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "task-update",
+      "name": "Update Task",
+      "description": "Change the status of a task, matched by id or title.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "task": {
+            "type": "string",
+            "description": "Task id or title"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pending",
+              "active",
+              "done"
+            ]
+          }
+        },
+        "required": [
+          "task",
+          "status"
+        ]
+      },
+      "category": "tasks",
+      "tags": [
+        "tasks",
+        "planning"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "task-list",
+      "name": "List Tasks",
+      "description": "Read the current task list.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "category": "tasks",
+      "tags": [
+        "tasks",
+        "planning"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "scaffold_project",
+      "name": "Scaffold Project",
+      "description": "Generate a framework-correct project with optional database and extras (Docker, CI, testing, linting, env, README).",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Project name (kebab-case)"
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "javascript",
+              "python",
+              "go"
+            ],
+            "description": "Programming language"
+          },
+          "framework": {
+            "type": "string",
+            "enum": [
+              "express",
+              "fastify",
+              "flask",
+              "fastapi",
+              "gin"
+            ],
+            "description": "Framework to use"
+          },
+          "database": {
+            "type": "string",
+            "enum": [
+              "none",
+              "postgresql",
+              "mongodb",
+              "sqlite"
+            ],
+            "description": "Database type (default: none)"
+          },
+          "extras": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "docker",
+                "ci",
+                "testing",
+                "linting",
+                "env",
+                "readme"
+              ]
+            },
+            "description": "Extra features to include"
+          },
+          "destination": {
+            "type": "string",
+            "description": "Destination directory (default: current workspace root)"
+          }
+        },
+        "required": [
+          "name",
+          "language",
+          "framework"
+        ]
+      },
+      "category": "project",
+      "tags": [
+        "scaffold",
+        "project-generation"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "pie-impact",
+      "name": "Analyze Change Impact",
+      "description": "List every workspace file that imports and uses symbols from a file, ranked by dependency depth.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "Absolute path of the changed file. Defaults to the active editor."
+          }
+        }
+      },
+      "category": "intelligence",
+      "tags": [
+        "pie",
+        "impact",
+        "dependencies",
+        "symbols"
+      ],
+      "version": "1.0.0",
+      "author": "Inari Coder Pro",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-code-mode",
+      "name": "code-mode",
+      "description": "Create a JavaScript-enabled tool that combines multiple MCP server tools. \nThis allows you to write scripts that call multiple tools and combine their results.\nUse the mcp-find tool to find servers and make sure they are are ready with the mcp-add tool. When running\nmcp-add, we don't have to activate the tools.\n",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name for the new code-mode tool (will be prefixed with 'code-mode-')"
+          },
+          "servers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of MCP server names whose tools should be available in the JavaScript environment"
+          }
+        },
+        "required": [
+          "servers",
+          "name"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-mcp-activate-profile",
+      "name": "mcp-activate-profile",
+      "description": "Activate a saved profile by loading its servers into the current gateway.\nThis will merge the profile's servers with currently active servers.\nServers that are already active will be skipped.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Profile ID to activate"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-mcp-add",
+      "name": "mcp-add",
+      "description": "Add a new MCP server to the session. \nThe server must already be enabled or be authorized by an enforcing policy provider.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "activate": {
+            "type": "boolean",
+            "description": "Activate all of the server's tools in the current session",
+            "default": true
+          },
+          "name": {
+            "type": "string",
+            "description": "Name of the MCP server to add to the registry (must exist in catalog)"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-mcp-config-set",
+      "name": "mcp-config-set",
+      "description": "Set configuration for an MCP server. \nThe server must already be enabled or be authorized by an enforcing policy provider.\nThe config object will be validated against the server's config schema. If validation fails, the error message will include the correct schema.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "config": {
+            "type": "object",
+            "description": "Configuration object for the server. This will be validated against the server's config schema."
+          },
+          "server": {
+            "type": "string",
+            "description": "Name of the MCP server to configure"
+          }
+        },
+        "required": [
+          "server",
+          "config"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-mcp-create-profile",
+      "name": "mcp-create-profile",
+      "description": "Create or update a profile with the current gateway state.\nA profile is a snapshot of all currently enabled servers and their configurations.\nIf a profile with the given name already exists, it will be updated with the current state.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the profile to create or update"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-mcp-exec",
+      "name": "mcp-exec",
+      "description": "Execute a tool that exists in the current session. This allows calling tools that may not be visible in listTools results.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "arguments": {
+            "type": "object",
+            "description": "Arguments to use for the tool call."
+          },
+          "name": {
+            "type": "string",
+            "description": "Name of the tool to execute"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-mcp-find",
+      "name": "mcp-find",
+      "description": "Find MCP servers in the current catalog by name, title, or description.\nIf the user is looking for new capabilities, use this tool to search the MCP catalog for servers that should potentially be enabled.\nThis will not enable the server but will return information about servers that could be enabled.\nIf we find an mcp server, it can be added with the mcp-add tool, and configured with mcp-config-set.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "limit": {
+            "type": "integer",
+            "description": "Maximum number of results to return (default: 10)"
+          },
+          "query": {
+            "type": "string",
+            "description": "Search query to find servers by name, title, or description (case-insensitive)"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    },
+    {
+      "id": "mcp-docker-mcp-toolkit-mcp-remove",
+      "name": "mcp-remove",
+      "description": "Remove an MCP server from the registry and reload the configuration. This will disable the server.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Name of the MCP server to remove from the registry"
+          }
+        },
+        "required": [
+          "name"
+        ]
+      },
+      "category": "mcp",
+      "tags": [
+        "mcp",
+        "Docker MCP Toolkit"
+      ],
+      "version": "1.0.0",
+      "author": "Docker MCP Toolkit",
+      "isActive": true
+    }
+  ]
+}

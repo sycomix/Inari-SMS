@@ -1,0 +1,4 @@
+com.inari.sms.test.app-androidTest-0 D:\inari sms\app\build\generated\res\resValues\androidTest\debug
+com.inari.sms.test.app-mergeDebugAndroidTestResources-1 D:\inari sms\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.inari.sms.test.app-mergeDebugAndroidTestResources-2 D:\inari sms\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.inari.sms.test.app-debugAndroidTest-3 D:\inari sms\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
